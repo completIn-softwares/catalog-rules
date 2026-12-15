@@ -52,7 +52,7 @@ final class RuleSet
     }
 
     /**
-     * The built-in rules.
+     * The rules of the WooCommerce plugin: what every consumer starts from.
      *
      * @param Units                     $units    Store units.
      * @param callable|null             $clock    Returns the current Unix time (time() by default).
@@ -94,6 +94,19 @@ final class RuleSet
             new ImageMissing(),
             new CategoryDefault(),
             new StockNegative(),
+        ];
+    }
+
+    /**
+     * Content rules (description, SEO, brand), opt-in: add them to defaults()
+     * on platforms that have those fields. Adding them to a running store
+     * changes its scores, so a consumer turns them on deliberately.
+     *
+     * @return list<Rule>
+     */
+    public static function content(): array
+    {
+        return [
             new DescriptionMissing(),
             new SeoMissing(),
             new BrandMissing(),

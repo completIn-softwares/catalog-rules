@@ -37,9 +37,6 @@ final class RuleEngineTest extends TestCase
         'image_missing',
         'category_default',
         'stock_negative',
-        'description_missing',
-        'seo_missing',
-        'brand_missing',
     ];
 
     public function testDefaultsInOrder(): void

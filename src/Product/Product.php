@@ -21,9 +21,12 @@ final class Product
      * @param string|null   $seoTitle       SEO title; null when the platform has none.
      * @param string|null   $seoDescription SEO description; null when the platform has none.
      * @param string|null   $brand          Brand; null when the platform has none.
-     * @param string|null   $sku            Product-level SKU (WooCommerce variable parent); null when none.
-     * @param string|null   $gtin           Product-level GTIN (WooCommerce variable parent or grouped); null when none.
-     * @param Stock|null    $stock          Product-level managed stock (WooCommerce variable parent); null when not managed there.
+     * @param string|null   $sku            Product-level SKU, only for a WooCommerce variable parent; null for a
+     *                                       product whose only variant carries it (else it is checked twice).
+     * @param string|null   $gtin           Product-level GTIN, only for a WooCommerce variable parent or grouped
+     *                                       product; null otherwise, as for sku.
+     * @param Stock|null    $stock          Product-level managed stock, only for a WooCommerce variable parent;
+     *                                       null otherwise, as for sku.
      * @param list<Variant> $variants       Sellable variants; exactly one for a product without options, none for a grouped one.
      */
     public function __construct(

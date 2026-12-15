@@ -179,6 +179,9 @@ final class RuleMatrixTest extends TestCase
      */
     private static function rules(): array
     {
-        return (new RuleSet(static fn (): array => RuleSet::defaults(new Units('kg', 'cm'), static fn (): int => 1_800_000_000, [], new FakeNcmTable())))->all();
+        return (new RuleSet(static fn (): array => array_merge(
+            RuleSet::defaults(new Units('kg', 'cm'), static fn (): int => 1_800_000_000, [], new FakeNcmTable()),
+            RuleSet::content(),
+        )))->all();
     }
 }
