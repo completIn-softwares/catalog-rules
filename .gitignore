@@ -1,0 +1,21 @@
+# Dependencies and tool caches
+/vendor/
+composer.lock
+.phpunit.cache/
+.phpunit.result.cache
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Notes kept out of the repo
+/docs/
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

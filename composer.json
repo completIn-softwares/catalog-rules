@@ -1,0 +1,31 @@
+{
+    "name": "completin/catalog-rules",
+    "description": "Catalog health rules shared by the CompletIn Catalog Checkup apps: GTIN, logistics and catalog checks, NCM lookup and the health score.",
+    "type": "library",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "CompletIn\\CatalogRules\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "CompletIn\\CatalogRules\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.1.0"
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
