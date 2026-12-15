@@ -5,10 +5,13 @@ declare(strict_types=1);
 namespace CompletIn\CatalogRules\Rules;
 
 use CompletIn\CatalogRules\Ncm\NcmLookup;
+use CompletIn\CatalogRules\Rules\Catalog\BrandMissing;
 use CompletIn\CatalogRules\Rules\Catalog\CategoryDefault;
+use CompletIn\CatalogRules\Rules\Catalog\DescriptionMissing;
 use CompletIn\CatalogRules\Rules\Catalog\ImageMissing;
 use CompletIn\CatalogRules\Rules\Catalog\PriceMissing;
 use CompletIn\CatalogRules\Rules\Catalog\SaleExpired;
+use CompletIn\CatalogRules\Rules\Catalog\SeoMissing;
 use CompletIn\CatalogRules\Rules\Catalog\SkuMissing;
 use CompletIn\CatalogRules\Rules\Catalog\StockNegative;
 use CompletIn\CatalogRules\Rules\Fiscal\Ncm;
@@ -91,6 +94,9 @@ final class RuleSet
             new ImageMissing(),
             new CategoryDefault(),
             new StockNegative(),
+            new DescriptionMissing(),
+            new SeoMissing(),
+            new BrandMissing(),
         ];
     }
 

@@ -52,6 +52,9 @@ final class RuleMatrixTest extends TestCase
         'image_missing' => [self::S, self::V, self::G, self::E],
         'category_default' => [self::S, self::V, self::G, self::E],
         'stock_negative' => [self::S, self::V, self::VA],
+        'description_missing' => [self::S, self::V, self::G, self::E],
+        'seo_missing' => [self::S, self::V, self::G, self::E],
+        'brand_missing' => [self::S, self::V, self::G, self::E],
     ];
 
     /**
@@ -143,6 +146,9 @@ final class RuleMatrixTest extends TestCase
             'image_missing' => ['hasImage' => false],
             'category_default' => ['categoryIds' => []],
             'stock_negative' => ['stock' => new Stock(-2)],
+            'description_missing' => ['description' => '<p>&nbsp;</p>'],
+            'seo_missing' => ['seoTitle' => ''],
+            'brand_missing' => ['brand' => ''],
         };
     }
 
