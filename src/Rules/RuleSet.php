@@ -155,11 +155,17 @@ final class RuleSet
     private static function noNcmTable(): NcmLookup
     {
         return new class () implements NcmLookup {
+            /**
+             * {@inheritDoc}
+             */
             public function loaded(): bool
             {
                 return false;
             }
 
+            /**
+             * {@inheritDoc}
+             */
             public function current(string $code, string $date): bool
             {
                 return false;

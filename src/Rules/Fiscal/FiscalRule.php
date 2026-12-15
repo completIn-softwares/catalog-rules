@@ -17,6 +17,9 @@ use CompletIn\CatalogRules\Rules\Category;
  */
 abstract class FiscalRule extends BaseRule
 {
+    /**
+     * @param Ncm $ncm Shared NCM validation.
+     */
     public function __construct(protected Ncm $ncm)
     {
     }

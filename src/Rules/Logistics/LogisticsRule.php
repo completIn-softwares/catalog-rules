@@ -17,6 +17,9 @@ use CompletIn\CatalogRules\Rules\Units;
  */
 abstract class LogisticsRule extends BaseRule
 {
+    /**
+     * @param Units $units Store units.
+     */
     public function __construct(protected Units $units)
     {
     }
